@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Shubhash Yadav 👋
 
-<!--
-**shuyad02/shuyad02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Software Engineer from Mumbai, India, focused on building secure, scalable web applications and cloud-native backends.
 
-Here are some ideas to get you started:
+- **Languages:** Python, TypeScript, JavaScript, Java
+- **Frontend:** Next.js, React.js, Tailwind CSS
+- **Backend & Databases:** FastAPI, Spring Boot, Node.js, PostgreSQL, MySQL, Prisma
+- **Cloud & DevOps:** Docker, GitHub Actions, AWS (learning & building)
+- **Connect:** [LinkedIn](https://www.linkedin.com/in/shubhashyadav26) · [Email](mailto:shubhashy750@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Projects
+- **[ScholarAI](https://github.com/shuyad02/scholar-ai)** — AI-powered scholarship matching platform with deterministic scoring, RAG Copilot, and JWT RBAC (`Next.js`, `TypeScript`, `PostgreSQL`, `Prisma`)
+- **[TrueHire](https://github.com/shuyad02/TrueHire)** — Full-stack hiring & upskilling platform (`Next.js 15`, `Express`, `FastAPI`, `Gemini AI`)
+- **[Healthcare Claims Management](https://github.com/shuyad02/healthcare-claims-management)** — Role-based claims platform with 15+ REST APIs and 80%+ JUnit/Mockito test coverage (`Spring Boot`, `React`, `MySQL`)
