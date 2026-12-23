@@ -12,3 +12,4 @@ Full-Stack Software Engineer from Mumbai, India, focused on building secure, sca
 - **[ScholarAI](https://github.com/shuyad02/scholar-ai)** — AI-powered scholarship matching platform with deterministic scoring, RAG Copilot, and JWT RBAC (`Next.js`, `TypeScript`, `PostgreSQL`, `Prisma`)
 - **[TrueHire](https://github.com/shuyad02/TrueHire)** — Full-stack hiring & upskilling platform (`Next.js 15`, `Express`, `FastAPI`, `Gemini AI`)
 - **[Healthcare Claims Management](https://github.com/shuyad02/healthcare-claims-management)** — Role-based claims platform with 15+ REST APIs and 80%+ JUnit/Mockito test coverage (`Spring Boot`, `React`, `MySQL`)
+- **[PromptShield](https://github.com/shuyad02/PromptShield)** — Enterprise LLM Security Gateway & Shadow-AI Firewall with Redis Lua rate limiting and SHA-256 hash-chained audit logs (`Python`, `FastAPI`, `Redis`, `Next.js`)
